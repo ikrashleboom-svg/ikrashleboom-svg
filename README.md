@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Azimbek Amandykov 👋
 
-<!--
-**ikrashleboom-svg/ikrashleboom-svg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+2nd-year Software Engineering student at **Astana IT University**.
+I'm learning web development and AI-assisted development with Claude Code.
 
-Here are some ideas to get you started:
+## Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Java · JavaScript · HTML/CSS · Git
+
+## Contacts
+
+- Website: [about-me-eight-theta.vercel.app](https://about-me-eight-theta.vercel.app)
+- Telegram: [@aman1ykov_a](https://t.me/aman1ykov_a)
+- Email: [azimbekamandykov@gmail.com](mailto:azimbekamandykov@gmail.com)
